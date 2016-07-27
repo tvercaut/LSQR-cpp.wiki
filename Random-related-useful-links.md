@@ -10,8 +10,24 @@ lsq_linear from Python SciPy can solve matrix-free non-negative (bound-constrain
 http://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.lsq_linear.html
 http://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.linalg.LinearOperator.html#scipy.sparse.linalg.LinearOperator
 
+scipy.optimize.minimize from Python SciPy can be provided with callable jacobin and hessian functions meaning it can do non-linear least squares with custom matrix-free implementation of the product of a vector with the hessian
+http://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.minimize.html
+
+
 Eigen has some initial support for matrix-free, no linear least-squares though
 http://eigen.tuxfamily.org/dox/group__MatrixfreeSolverExample.html
 
 Matrix-Free Convex Optimisation Modeling, in python
 http://stanford.edu/%7Eboyd/papers/abs_ops.html
+
+Ceres provides many nonlinear least-squares solvers and an implementation of l-BFGS
+http://ceres-solver.org
+
+libLBFGS provides a c implementation of L-BFGS and OWL-QN (for L1 regularisation)
+http://www.chokkan.org/software/liblbfgs/
+
+NLopt provides several (mostly MIT licensed) non-linear optimisers
+http://ab-initio.mit.edu/wiki/index.php/NLopt
+
+CppOptimizationLibrary also provides a few non-linear optimisers in c++ under an MIT license
+https://github.com/PatWie/CppNumericalSolvers
