@@ -36,3 +36,6 @@ COINS-OR has a number of solvers and is licensed under the Eclipse Public Licens
 http://www.coin-or.org  
 https://projects.coin-or.org/Clp  
 https://github.com/ampl/coin/blob/master/Clp/src/ClpPdco.hpp
+
+BCLS (L-GPL) relies on LSQR to implement bound constraints:  
+http://www.cs.ubc.ca/~mpf/bcls/index.html
