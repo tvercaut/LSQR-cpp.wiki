@@ -35,7 +35,11 @@ https://github.com/PatWie/CppNumericalSolvers
 COINS-OR has a number of solvers and is licensed under the Eclipse Public License (EPL). It notably has a c++ implementation of PDCO and LSQR as part of their Clp sub package:  
 http://www.coin-or.org  
 https://projects.coin-or.org/Clp  
-https://github.com/ampl/coin/blob/master/Clp/src/ClpPdco.hpp
+https://github.com/ampl/coin/blob/master/Clp/src/ClpPdco.hpp  
+https://projects.coin-or.org/Ipopt  
 
 BCLS (L-GPL) relies on LSQR to implement bound constraints:  
 http://www.cs.ubc.ca/~mpf/bcls/index.html
+
+A BSD C implementation of L-BFGS-B:  
+https://github.com/stephenbeckr/L-BFGS-B-C  
